@@ -283,5 +283,4 @@ Cisco Packet Tracer is a simulation environment. Its device models and supported
 ---
 
 **Author:** Kaustuv Rimal  
-**Project type:** Personal network engineering and cybersecurity portfolio  
 **Environment:** Cisco Packet Tracer (isolated simulation)
